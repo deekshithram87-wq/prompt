@@ -1,0 +1,6 @@
+{
+  "name": "Wayfinder",
+  "description": "Interactive student career atlas comparing current skills against target roles with live gap analysis and learning roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
